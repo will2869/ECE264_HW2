@@ -24,19 +24,27 @@ void eliminate(int n, int k)
 	
   // initialize all elements
 
+	int currentIdx = 0;	
 
-  
-  // counting to k,
-  // mark the eliminated element
-  // print the index of the marked element
-  // repeat until only one element is unmarked
+	for (int i = 0; i < n; i++) {
 
+		int count = 0;
 
+		while (count < k) {
+			
+			if (arr[currentIdx] != -1) {
+				count++;
+			}
 
+			currentIdx = (count != k) ? currentIdx+1 : currentIdx;
+			currentIdx = (currentIdx == n) ? 0 : currentIdx;
+			
+		}
 
-  // print the last one
+		arr[currentIdx] = -1;
+		printf("%d\n", currentIdx);
 
-
+	}
 
 
   // release the memory of the array
