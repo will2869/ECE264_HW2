@@ -23,6 +23,8 @@ void eliminate(int n, int k)
   // expressions like a[i]
 	
   // initialize all elements
+	
+  	for (int i = 0; i < n; i++) arr[i] = 0;
 
 	int currentIdx = 0;	
 
